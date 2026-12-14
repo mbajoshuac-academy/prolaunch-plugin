@@ -2,7 +2,7 @@
   "mcpServers": {
     "serlzo": {
       "type": "http",
-      "url": "SERLZO_MCP_URL"
+      "url": "https://mcp.serlzo.com/mcp"
     }
   }
 }
