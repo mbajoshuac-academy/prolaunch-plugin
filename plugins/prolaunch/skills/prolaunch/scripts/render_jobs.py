@@ -1,4 +1,4 @@
-"""Turn sio's exported HTML creatives into PNGs.
+"""Turn Prolaunch's exported HTML creatives into PNGs.
 
   python render_jobs.py path/to/out/_render/jobs.json
 
