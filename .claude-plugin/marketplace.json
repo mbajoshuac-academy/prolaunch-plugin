@@ -1,0 +1,11 @@
+{
+  "name": "sio",
+  "owner": { "name": "Joshua Mba" },
+  "plugins": [
+    {
+      "name": "sio",
+      "source": "./plugins/sio",
+      "description": "Launch a digital product with Claude: idea, offer, pages, emails, ads and content, set up in Serlzo."
+    }
+  ]
+}

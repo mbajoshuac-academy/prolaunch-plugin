@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "serlzo": {
+      "type": "http",
+      "url": "SERLZO_MCP_URL"
+    }
+  }
+}
