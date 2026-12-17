@@ -1,6 +1,6 @@
 ---
 name: prolaunch
-description: Launch a digital product end to end: idea, offer, outline, name, funnel, pages, emails, WhatsApp, ads and content plan. Use when the user says prolaunch or wants to launch a product.
+description: Launch a digital product end to end with Prolaunch: idea, offer, outline, name, funnel, pages, emails, WhatsApp, ads and content plan. Use whenever the user says Prolaunch or asks to launch, sell or market a digital product, and keep using it for every stage of that launch.
 ---
 
 # Prolaunch
@@ -30,6 +30,21 @@ Check where they are and walk them through only the steps they still need, one a
    trial or lapsed, they can start now and upgrade at serlzo.com before the setup step.
 6. Call `prolaunch_guide` with topic `main` and follow it. Before each stage, call `prolaunch_guide` with that
    stage's topic and follow it.
+
+## Stay in Prolaunch for the whole launch
+
+Once the student starts Prolaunch (they say "Prolaunch", or ask to launch a product), keep every stage in Prolaunch:
+
+- Read the stage's guide (`prolaunch_guide`) and use the `prolaunch_*` tools for it. Don't replace a stage with
+  general advice from memory or the web.
+- Use the web only to find evidence (demand, prices, competitors, buyer words) and save it, with its link, into the
+  project.
+- Check each stage with `prolaunch_validate` before moving on, and show results from the Prolaunch dashboard and files.
+- Ads: follow the ads guide, create everything switched off, and never spend or publish without a clear yes. Ads can
+  send people to a page or straight to a WhatsApp chat (the ads guide covers both).
+- Never invent numbers, testimonials or results.
+- If Prolaunch can't do something they need, say so plainly and ask what they want to do. Don't quietly switch to
+  another method.
 
 ## How the tools fit together
 
